@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Gabriel Batalha 👋
 
-<!--
-**BIBIBATALHA13/BIBIBATALHA13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+- 🎂 Tenho 16 anos.
+- 🎓 Estudo **Informática para Internet**.
+- 😄 O que eu mais gosto no curso: o ar-condicionado.
+- 🎯 Meu objetivo é aprender para ajudar na empresa do meu pai.
+- 🎮 Gosto de jogos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias que estou aprendendo
+
+- HTML
+- JavaScript
+- Lógica de programação
+- Git
+- GitHub
+- Markdown
